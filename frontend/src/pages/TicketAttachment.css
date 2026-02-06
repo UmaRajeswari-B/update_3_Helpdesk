@@ -1,0 +1,136 @@
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-slideDown {
+  animation: slideDown 0.4s ease forwards;
+}
+
+/* Toast notifications */
+.toast {
+  position: fixed;
+  top: 16px;                 /* ⬅ slightly less */
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.6rem 1.4rem;    /* ⬅ smaller */
+  border-radius: 10px;       /* ⬅ tighter */
+  font-weight: 600;
+  font-size: 14px;           /* ⬅ smaller text */
+  color: white;
+  z-index: 50;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  animation: slideDown 0.3s ease;
+}
+
+.toast.success {
+  background-color: #10b981;
+}
+
+.toast.error {
+  background-color: #ef4444;
+}
+
+/* Card */
+.ticket-card {
+  background-color: white;
+  padding: 1.6rem;           /* ⬅ reduced */
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.ticket-title {
+  font-size: 1.6rem;         /* ⬅ slightly smaller */
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+.ticket-desc {
+  font-size: 0.95rem;        /* ⬅ smaller */
+  color: #374151;
+  margin-top: 0.25rem;
+}
+
+/* Status badge */
+.status-badge {
+  padding: 0.2rem 0.6rem;    /* ⬅ smaller */
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 13px;           /* ⬅ smaller */
+  color: white;
+}
+
+.status-open { background-color: #ef4444; }
+.status-pending { background-color: #f59e0b; }
+.status-closed { background-color: #10b981; }
+
+/* SELECT FILE BUTTON */
+.file-input-label {
+  background-color: #3bddf6;
+  color: white;
+  padding: 0.5rem 1.2rem;    /* ⬅ reduced height & width */
+  font-weight: 600;
+  font-size: 14px;           /* ⬅ smaller text */
+  border-radius: 10px;       /* ⬅ slightly smaller */
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.file-input-label:hover {
+  background-color: #2563eb;
+}
+
+/* UPLOAD BUTTON */
+.upload-button {
+  background-color: #05b57a;
+  color: white;
+  padding: 0.2rem 1.2rem;    /* ⬅ reduced */
+  font-weight: 500;
+  font-size: 14px;           /* ⬅ smaller */
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+
+
+.upload-button:hover {
+  background-color: #059627;
+}
+
+/* Uploaded file badge */
+.file-badge {
+  display: inline-flex;      /* ⬅ better alignment */
+  align-items: center;
+  gap: 8px;
+  padding: 0.25rem 0.6rem;   /* ⬅ slightly smaller */
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 13px;           /* ⬅ smaller */
+  color: white;
+}
+
+.file-success { background-color: #10b981; }
+.file-failed { background-color: #ef4444; }
+
+/* Delete button */
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #dc2626;
+  font-size: 14px;           /* ⬅ smaller */
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.delete-btn:hover {
+  transform: scale(1.15);    /* ⬅ slightly less aggressive */
+}
